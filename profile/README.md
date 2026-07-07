@@ -1,4 +1,4 @@
-Looking for a smarter way to trade and save? **Traders Launch** is a prop trading platform offering funded trading accounts, structured evaluation programs, and opportunities for traders to scale their capital with disciplined risk management. You can now get an **exclusive 15% discount** by using the promo code: **INVEST** when you register or purchase a challenge.
+Looking for a smarter way to trade and save? **Traders Launch** is a prop trading platform offering funded trading accounts, structured evaluation programs, and opportunities for traders to scale their capital with disciplined risk management. You can now get an **exclusive 15% discount** by using the promo code: **INVEST** when you register or purchase a challenge!
 
 💎 **Why Choose Traders Launch?**
 Traders Launch provides trader-focused funding programs, transparent evaluation rules, and scalable account options designed to help traders build consistency and access funded capital.
